@@ -1,5 +1,14 @@
 window.BLOG_POSTS = [
   {
+    "slug": "growing-in-skipton-castle-street-and-a-new-family-home",
+    "title": "Growing in Skipton: Castle Street and a New Family Home",
+    "excerpt": "High demand for our Castle Street property in Skipton meant we removed the listing early, and another affordable three bedroom family home is due for completion early in the New Year.",
+    "date": "2026-12-08",
+    "dateLabel": "8 December 2026",
+    "category": "",
+    "readTime": "2 min read"
+  },
+  {
     "slug": "supporting-local-growth-with-pass-learn",
     "title": "Supporting Local Growth with Pass Learn",
     "excerpt": "Wilkins Naylor Homes is proud to highlight Pass Learn, a growing North Yorkshire distance learning provider, and reaffirm our commitment to supporting local employers with high quality accommodation solutions.",
