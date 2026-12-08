@@ -58,7 +58,7 @@ function renderHomepageBlogPreview() {
   const track = document.querySelector("[data-home-blog-track]");
   if (!track) return;
 
-  const posts = Array.isArray(window.BLOG_POSTS) ? window.BLOG_POSTS.slice(0, 4) : [];
+  const posts = Array.isArray(window.BLOG_POSTS) ? window.BLOG_POSTS : [];
   if (!posts.length) return;
 
   track.innerHTML = posts.map(createBlogCardMarkup).join("");

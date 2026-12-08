@@ -1,8 +1,8 @@
 window.BLOG_POSTS = [
   {
     "slug": "growing-in-skipton-castle-street-and-a-new-family-home",
-    "title": "Growing in Skipton: Castle Street and a New Family Home",
-    "excerpt": "High demand for our Castle Street property in Skipton meant we removed the listing early, and another affordable three bedroom family home is due for completion early in the New Year.",
+    "title": "Homes to Rent in Skipton: Castle Street and a New 3 Bed Home",
+    "excerpt": "High demand for our Castle Street rental in Skipton meant we removed the listing early. An affordable three bedroom family home to rent in Skipton follows early in the New Year.",
     "date": "2026-12-08",
     "dateLabel": "8 December 2026",
     "category": "",

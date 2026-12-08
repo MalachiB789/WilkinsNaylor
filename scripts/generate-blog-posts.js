@@ -207,8 +207,22 @@ function loadPosts() {
     .sort((left, right) => right.date.localeCompare(left.date));
 }
 
+const SITE_URL = "https://wilkinsnaylor.co.uk";
+const SITE_NAME = "Wilkins Naylor";
+
 function renderPostPage(post) {
   const metaLine = post.dateLabel;
+  const postUrl = `${SITE_URL}/blog/${post.slug}/`;
+  const structuredData = JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: post.title,
+    description: post.excerpt,
+    datePublished: post.date,
+    mainEntityOfPage: postUrl,
+    author: { "@type": "Organization", name: SITE_NAME, url: `${SITE_URL}/` },
+    publisher: { "@type": "Organization", name: SITE_NAME, url: `${SITE_URL}/` },
+  }).replaceAll("<", "\\u003c");
 
   return `<!doctype html>
 <html lang="en">
@@ -216,8 +230,15 @@ function renderPostPage(post) {
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <title>${escapeHtml(post.title)} | Blog</title>
+  <title>${escapeHtml(post.title)} | ${SITE_NAME}</title>
   <meta name="description" content="${escapeHtml(post.excerpt)}" />
+  <link rel="canonical" href="${postUrl}" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="${SITE_NAME}" />
+  <meta property="og:title" content="${escapeHtml(post.title)}" />
+  <meta property="og:description" content="${escapeHtml(post.excerpt)}" />
+  <meta property="og:url" content="${postUrl}" />
+  <script type="application/ld+json">${structuredData}</script>
 
   <link rel="icon" href="../../favicon.ico" sizes="any" />
   <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
