@@ -1,5 +1,14 @@
 window.BLOG_POSTS = [
   {
+    "slug": "newly-refurbished-two-bedroom-flat-in-barnoldswick",
+    "title": "Newly Refurbished Two-Bedroom Flat in Barnoldswick",
+    "excerpt": "Our latest rental property is a two-bedroom flat in the heart of Barnoldswick, finished to a high standard and close to the town centre.",
+    "date": "2026-12-14",
+    "dateLabel": "14 December 2026",
+    "category": "",
+    "readTime": "2 min read"
+  },
+  {
     "slug": "growing-in-skipton-castle-street-and-a-new-family-home",
     "title": "Homes to Rent in Skipton: Castle Street and a New 3 Bed Home",
     "excerpt": "High demand for our Castle Street rental in Skipton meant we removed the listing early. An affordable three bedroom family home to rent in Skipton follows early in the New Year.",
