@@ -1,5 +1,14 @@
 window.BLOG_POSTS = [
   {
+    "slug": "how-to-start-a-career-in-property-construction-and-property-management",
+    "title": "How to Start a Career in Property, Construction and Property Management",
+    "excerpt": "Wilkins Naylor has partnered with Pass Careers and Pass Apprenticeships. Here is our guide to careers in property, construction and property management.",
+    "date": "2026-12-15",
+    "dateLabel": "15 December 2026",
+    "category": "",
+    "readTime": "8 min read"
+  },
+  {
     "slug": "newly-refurbished-two-bedroom-flat-in-barnoldswick",
     "title": "Newly Refurbished Two-Bedroom Flat in Barnoldswick",
     "excerpt": "Our latest rental property is a two-bedroom flat in the heart of Barnoldswick, finished to a high standard and close to the town centre.",
